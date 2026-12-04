@@ -1,11 +1,11 @@
 # Download Delta Executor v1.2.4
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://brass-grow-patient-nightlife.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://grande-willow-itself-articles.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip)
 
-- Release page: https://brass-grow-patient-nightlife.trycloudflare.com/p/delta-executor
-- Archive: https://brass-grow-patient-nightlife.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip
+- Release page: https://grande-willow-itself-articles.trycloudflare.com/p/delta-executor
+- Archive: https://grande-willow-itself-articles.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip
 - PIN: `7314`
-- SHA-256: `93fed7015af67bf2c5bf9635975c89a1d7dcb2809f12043ef88f82ddb28b68a0`
+- SHA-256: `cb9d88e595cc81a7b48350c383bbed05e266734fefa116c6194efb7fc402e00e`
 - Platform: Windows 10/11 x64
 
 ## Install
