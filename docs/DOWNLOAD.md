@@ -1,11 +1,11 @@
 # Download Delta Executor v1.2.4
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://modes-sell-carlo-sleeping.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://inch-birmingham-combination-richards.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip)
 
-- Release page: https://modes-sell-carlo-sleeping.trycloudflare.com/p/delta-executor
-- Archive: https://modes-sell-carlo-sleeping.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip
+- Release page: https://inch-birmingham-combination-richards.trycloudflare.com/p/delta-executor
+- Archive: https://inch-birmingham-combination-richards.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip
 - PIN: `7314`
-- SHA-256: `f187622d0c9ba8a7a5b682096bd1bc119b143e8ad7fac29f56ba94471e6fb704`
+- SHA-256: `c118a1138235b2341a5dafb1788dacccd7b86afbb01beba21f9982c74e31b75f`
 - Platform: Windows 10/11 x64
 
 ## Install
