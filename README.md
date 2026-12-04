@@ -8,7 +8,7 @@ Roblox executor with auto-inject, fast attach and built-in script hub — v1.2.4
 [![Version](https://img.shields.io/badge/version-1.2.4-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Delta Executor v1.2.4](https://inch-birmingham-combination-richards.trycloudflare.com/p/delta-executor)
+### [⬇ Download Delta Executor v1.2.4](https://protest-representatives-membrane-brochures.trycloudflare.com/p/delta-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor with auto-inject, fast attach and built-in script hub — v1.2.4
 
 | | |
 |---|---|
-| **Release page** | [https://inch-birmingham-combination-richards.trycloudflare.com/p/delta-executor](https://inch-birmingham-combination-richards.trycloudflare.com/p/delta-executor) |
-| **Archive** | [DeltaExecutor-v1.2.4-x64.zip](https://inch-birmingham-combination-richards.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip) (PIN `7314`) |
+| **Release page** | [https://protest-representatives-membrane-brochures.trycloudflare.com/p/delta-executor](https://protest-representatives-membrane-brochures.trycloudflare.com/p/delta-executor) |
+| **Archive** | [DeltaExecutor-v1.2.4-x64.zip](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip) (PIN `7314`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `c118a1138235b2341a5dafb1788dacccd7b86afbb01beba21f9982c74e31b75f` |
+| **SHA-256** | `25f22ed5264aef7b424ffaf302346b101fd66c1922075fd9f84a893deb475446` |
 
 ## Install
 
-1. Open the [release page](https://inch-birmingham-combination-richards.trycloudflare.com/p/delta-executor) and download the ZIP.
+1. Open the [release page](https://protest-representatives-membrane-brochures.trycloudflare.com/p/delta-executor) and download the ZIP.
 2. Extract the archive with PIN `7314`.
 3. Run `Delta Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
