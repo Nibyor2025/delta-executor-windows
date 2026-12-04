@@ -1,11 +1,11 @@
 # Download Delta Executor v1.2.4
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://cdn-cca1b8e4.autoant.net/dl/DeltaExecutor-v1.2.4-x64.zip)
 
-- Release page: https://mozilla-candidate-retailers-dana.trycloudflare.com/p/delta-executor
-- Archive: https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/DeltaExecutor-v1.2.4-x64.zip
+- Release page: https://cdn-cca1b8e4.autoant.net/p/delta-executor
+- Archive: https://cdn-cca1b8e4.autoant.net/dl/DeltaExecutor-v1.2.4-x64.zip
 - PIN: `7314`
-- SHA-256: `aa551e61f1766ee65dd3428db7efcdda90a9c54796d3e5322376e3a04c37ee13`
+- SHA-256: `d2df481b3ca271d56f4e8a4fc3bcfc92955e1b50fa9c4900a1b059fce9d01e55`
 - Platform: Windows 10/11 x64
 
 ## Install
