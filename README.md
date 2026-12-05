@@ -21,7 +21,7 @@ Roblox executor with auto-inject, fast attach and built-in script hub — v1.2.4
 | **Release page** | [https://dl-42cff205.future-vn.com/p/delta-executor](https://dl-42cff205.future-vn.com/p/delta-executor) |
 | **Archive** | [DeltaExecutor-v1.2.4-x64.zip](https://dl-42cff205.future-vn.com/dl/DeltaExecutor-v1.2.4-x64.zip) (PIN `7314`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `9b046c1501440b70fe0e0ea106734d5faee0dada53b643951cb9325b8e1b0731` |
+| **SHA-256** | `c8dd9f5b7357af17f4f0f9b0cb72d0e9071f4fa60a0802ffb888e5d342829e41` |
 
 ## Install
 
